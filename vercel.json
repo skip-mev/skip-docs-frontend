@@ -1,7 +1,7 @@
 {
     "rewrites": [
-        { "source": "/go", "destination": "https://cosmos-labs-korea.mintlify.site/go/general/getting-started" },
-        { "source": "/go/:path*", "destination": "https://cosmos-labs-korea.mintlify.site/go/:path*" }
+        { "source": "/go", "destination": "https://skip-go-docs.mintlify.site/go/general/getting-started" },
+        { "source": "/go/:path*", "destination": "https://skip-go-docs.mintlify.site/go/:path*" }
     ],
     "redirects": [
         { "source": "/", "destination": "/go", "statusCode": 301 },
